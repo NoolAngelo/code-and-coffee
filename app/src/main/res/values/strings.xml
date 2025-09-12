@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">code and coffee</string>
+    <!-- Accessibility content descriptions -->
+    <string name="cd_back">Back</string>
+    <string name="cd_favorite">Favorite</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_profile">Profile</string>
 </resources>

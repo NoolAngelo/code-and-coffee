@@ -54,6 +54,7 @@
         android:layout_alignParentBottom="true"
         android:layout_marginTop="44dp"
         android:background="@drawable/roundbtn"
+        android:contentDescription="@string/cd_back"
         android:src="@drawable/arrowbackbtn"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.104"
