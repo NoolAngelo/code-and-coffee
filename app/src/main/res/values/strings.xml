@@ -1,8 +1,70 @@
 <resources>
-    <string name="app_name">code and coffee</string>
+    <string name="app_name">Code and Coffee</string>
+    
     <!-- Accessibility content descriptions -->
     <string name="cd_back">Back</string>
     <string name="cd_favorite">Favorite</string>
     <string name="cd_home">Home</string>
     <string name="cd_profile">Profile</string>
+    <string name="cd_filter">Filter options</string>
+    <string name="cd_search">Search coffee</string>
+    <string name="cd_cappuccino">Cappuccino</string>
+    <string name="cd_cold_brew">Cold Brew</string>
+    <string name="cd_latte">Latte Macchiato</string>
+    <string name="cd_hot_chocolate">Hot Chocolate</string>
+    <string name="cd_americano">Americano</string>
+    
+    <!-- Main Screen -->
+    <string name="hot_smooth_tasty">Hot Smooth\n &amp; Tasty.</string>
+    <string name="drink_coffee">Drink Coffee</string>
+    <string name="brand_name">Code &amp; Coffee Co.</string>
+    
+    <!-- Menu Screen -->
+    <string name="good_morning">Good Morning</string>
+    <string name="grab_coffee_message">Grab your first coffee in this morning</string>
+    <string name="search_coffee">Search Coffee</string>
+    <string name="popular_coffee">Popular Coffee</string>
+    <string name="see_all">See All</string>
+    
+    <!-- Coffee Types -->
+    <string name="cold_brew">Cold Brew</string>
+    <string name="espresso">Espresso</string>
+    <string name="cappuccino">Cappuccino</string>
+    <string name="latte">Latte</string>
+    <string name="americano">Americano</string>
+    
+    <!-- Checkout Screen -->
+    <string name="detail">Detail</string>
+    <string name="size">Size</string>
+    <string name="topping">Topping</string>
+    <string name="small">Small</string>
+    <string name="medium">Medium</string>
+    <string name="large">Large</string>
+    <string name="extra_large">X Large</string>
+    <string name="almond">Almond</string>
+    <string name="cream">Cream</string>
+    <string name="nutmeg">Nutmeg</string>
+    <string name="chocolate">Chocolate</string>
+    <string name="add_to_cart">Add to cart</string>
+    <string name="cappuccino_description">Espresso, steamed whole milk, and thick foam—a perfect blend for a velvety, aromatic delight!</string>
+    <string name="price_format">$ %1$.2f</string>
+    <string name="rating_format">⭐ %1$.1f</string>
+    
+    <!-- Toast Messages -->
+    <string name="added_to_cart">Added to cart!</string>
+    <string name="added_to_favorites">Added to favorites</string>
+    <string name="removed_from_favorites">Removed from favorites</string>
+    
+    <!-- Screen Titles -->
+    <string name="menu">Menu</string>
+    <string name="checkout">Checkout</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Accessibility -->
+    <string name="cd_coffee_image">Coffee image</string>
+    
+    <!-- Profile Screen -->
+    <string name="dark_mode">Dark mode</string>
+    <string name="notification">Notification</string>
+    <string name="edit_profile">Edit Profile</string>
 </resources>

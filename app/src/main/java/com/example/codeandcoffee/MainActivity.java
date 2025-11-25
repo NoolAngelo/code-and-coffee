@@ -4,29 +4,35 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.view.View;
-import android.widget.Button;
 
+import com.example.codeandcoffee.databinding.ActivityMainBinding;
+
+/**
+ * Welcome/Splash screen for the Code and Coffee app.
+ * Displays the brand and allows users to proceed to the coffee menu.
+ */
 public class MainActivity extends AppCompatActivity {
-    private Button btnPage1;
+    private ActivityMainBinding binding;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
+        binding = ActivityMainBinding.inflate(getLayoutInflater());
+        setContentView(binding.getRoot());
 
-        btnPage1=findViewById(R.id.btnDrinkCoffee);
-        btnPage1.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent=new Intent(MainActivity.this,MainActivity2.class);
-                startActivity(intent);
-            }
-        });
-
-
-
-
+        setupClickListeners();
     }
 
+    private void setupClickListeners() {
+        binding.btnDrinkCoffee.setOnClickListener(v -> {
+            Intent intent = new Intent(this, CoffeeMenuActivity.class);
+            startActivity(intent);
+        });
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        binding = null;
+    }
 }

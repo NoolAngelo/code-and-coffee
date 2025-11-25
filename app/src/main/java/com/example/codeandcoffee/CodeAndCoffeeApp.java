@@ -5,15 +5,23 @@ import android.content.SharedPreferences;
 
 import androidx.appcompat.app.AppCompatDelegate;
 
+/**
+ * Application class for Code and Coffee app.
+ * Handles app-wide initialization including theme preferences.
+ */
 public class CodeAndCoffeeApp extends Application {
-    private static final String PREFS = "prefs";
-    private static final String KEY_DARK = "dark_mode";
 
     @Override
     public void onCreate() {
         super.onCreate();
-        SharedPreferences prefs = getSharedPreferences(PREFS, MODE_PRIVATE);
-        boolean dark = prefs.getBoolean(KEY_DARK, false);
-        AppCompatDelegate.setDefaultNightMode(dark ? AppCompatDelegate.MODE_NIGHT_YES : AppCompatDelegate.MODE_NIGHT_NO);
+        initializeTheme();
+    }
+
+    private void initializeTheme() {
+        SharedPreferences prefs = getSharedPreferences(
+                AppConstants.PREFS_NAME, MODE_PRIVATE);
+        boolean isDarkMode = prefs.getBoolean(AppConstants.KEY_DARK_MODE, false);
+        AppCompatDelegate.setDefaultNightMode(
+                isDarkMode ? AppCompatDelegate.MODE_NIGHT_YES : AppCompatDelegate.MODE_NIGHT_NO);
     }
 }

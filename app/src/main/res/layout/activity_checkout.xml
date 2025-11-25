@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CappuccinoCheckoutActivity">
+
+    <!-- Coffee Image -->
+    <ImageView
+        android:id="@+id/imageViewCoffee"
+        android:layout_width="match_parent"
+        android:layout_height="400dp"
+        android:contentDescription="@string/cd_coffee_image"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/cappucino1" />
+
+    <!-- Header Buttons -->
+    <ImageButton
+        android:id="@+id/btnback"
+        android:layout_width="48dp"
+        android:layout_height="46dp"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/roundbtn"
+        android:contentDescription="@string/cd_back"
+        android:src="@drawable/arrowbackbtn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvDetailTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/detail"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/btnback"
+        app:layout_constraintEnd_toStartOf="@+id/btnfavorite"
+        app:layout_constraintStart_toEndOf="@+id/btnback"
+        app:layout_constraintTop_toTopOf="@+id/btnback" />
+
+    <ImageButton
+        android:id="@+id/btnfavorite"
+        android:layout_width="48dp"
+        android:layout_height="46dp"
+        android:layout_marginEnd="24dp"
+        android:background="@drawable/roundbtn"
+        android:contentDescription="@string/cd_favorite"
+        android:src="@drawable/favoritebtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/btnback" />
+
+    <!-- Content Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="-40dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="32dp"
+        app:cardElevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imageViewCoffee">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="24dp">
+
+            <!-- Coffee Name and Rating -->
+            <TextView
+                android:id="@+id/txtCoffeeName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/spartan_extrabold"
+                android:textColor="@color/black"
+                android:textSize="24sp"
+                app:layout_constraintEnd_toStartOf="@+id/btnRating"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="Cappuccino" />
+
+            <Button
+                android:id="@+id/btnRating"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:backgroundTint="@color/coffee_brown_primary"
+                android:textSize="12sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="⭐ 4.5" />
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/txtCoffeeDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:fontFamily="sans-serif-light"
+                android:textColor="@color/black"
+                android:textSize="14sp"
+                app:layout_constraintTop_toBottomOf="@+id/txtCoffeeName"
+                tools:text="@string/cappuccino_description" />
+
+            <!-- Size Selection -->
+            <TextView
+                android:id="@+id/tvSizeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/spartan_extrabold"
+                android:text="@string/size"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/txtCoffeeDescription" />
+
+            <HorizontalScrollView
+                android:id="@+id/scrollSizes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:scrollbars="none"
+                app:layout_constraintTop_toBottomOf="@+id/tvSizeLabel">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnSmall"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:backgroundTint="@color/coffee_beige"
+                        android:text="@string/small"
+                        android:textColor="@color/black" />
+
+                    <Button
+                        android:id="@+id/btnMedium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:layout_marginStart="12dp"
+                        android:backgroundTint="@color/coffee_beige"
+                        android:text="@string/medium"
+                        android:textColor="@color/black" />
+
+                    <Button
+                        android:id="@+id/btnLarge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:layout_marginStart="12dp"
+                        android:backgroundTint="@color/coffee_brown_primary"
+                        android:text="@string/large" />
+
+                    <Button
+                        android:id="@+id/btnExtraLarge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:layout_marginStart="12dp"
+                        android:backgroundTint="@color/coffee_beige"
+                        android:text="@string/extra_large"
+                        android:textColor="@color/black" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Topping Selection -->
+            <TextView
+                android:id="@+id/tvToppingLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/spartan_extrabold"
+                android:text="@string/topping"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/scrollSizes" />
+
+            <HorizontalScrollView
+                android:id="@+id/scrollToppings"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:scrollbars="none"
+                app:layout_constraintTop_toBottomOf="@+id/tvToppingLabel">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btnAlmond"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:backgroundTint="@color/coffee_beige"
+                        android:text="@string/almond"
+                        android:textColor="@color/black" />
+
+                    <Button
+                        android:id="@+id/btnCream"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:layout_marginStart="12dp"
+                        android:backgroundTint="@color/coffee_beige"
+                        android:text="@string/cream"
+                        android:textColor="@color/black" />
+
+                    <Button
+                        android:id="@+id/btnNutmeg"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:layout_marginStart="12dp"
+                        android:backgroundTint="@color/coffee_brown_primary"
+                        android:text="@string/nutmeg" />
+
+                    <Button
+                        android:id="@+id/btnChocolate"
+                        android:layout_width="wrap_content"
+                        android:layout_height="42dp"
+                        android:layout_marginStart="12dp"
+                        android:backgroundTint="@color/coffee_beige"
+                        android:text="@string/chocolate"
+                        android:textColor="@color/black" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Price and Add to Cart -->
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/spartan_extrabold"
+                android:textColor="@color/black"
+                android:textSize="28sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:text="$ 4.33" />
+
+            <Button
+                android:id="@+id/btnAddToCart"
+                android:layout_width="0dp"
+                android:layout_height="54dp"
+                android:layout_marginStart="24dp"
+                android:backgroundTint="@color/coffee_brown_primary"
+                android:text="@string/add_to_cart"
+                android:textStyle="bold"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/tvPrice" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

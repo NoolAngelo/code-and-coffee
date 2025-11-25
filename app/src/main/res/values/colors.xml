@@ -2,4 +2,12 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    
+    <!-- Brand Colors -->
+    <color name="coffee_brown_dark">#421D00</color>
+    <color name="coffee_brown_primary">#42271E</color>
+    <color name="coffee_beige">#DCC6BE</color>
+    <color name="coffee_accent">#8D6658</color>
+    <color name="profile_edit_btn">#F36D6D</color>
+    <color name="background_light">#FCFBFA</color>
 </resources>

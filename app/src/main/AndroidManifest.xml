@@ -13,24 +13,34 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CodeAndCoffee"
         tools:targetApi="31">
+        
+        <!-- Profile Screen -->
         <activity
-            android:name=".MainActivityProfile"
+            android:name=".ProfileActivity"
             android:exported="false"
-            android:parentActivityName=".MainActivity2" />
+            android:label="@string/profile"
+            android:parentActivityName=".CoffeeMenuActivity" />
+        
+        <!-- Checkout Screen -->
         <activity
-            android:name=".cappuccinocheckout"
+            android:name=".CappuccinoCheckoutActivity"
             android:exported="false"
-            android:parentActivityName=".MainActivity2" />
+            android:label="@string/checkout"
+            android:parentActivityName=".CoffeeMenuActivity" />
+        
+        <!-- Coffee Menu Screen -->
         <activity
-            android:name=".MainActivity2"
+            android:name=".CoffeeMenuActivity"
             android:exported="false"
+            android:label="@string/menu"
             android:parentActivityName=".MainActivity" />
+        
+        <!-- Welcome/Splash Screen (Launcher) -->
         <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
