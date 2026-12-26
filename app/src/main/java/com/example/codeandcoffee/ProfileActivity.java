@@ -23,7 +23,6 @@ public class ProfileActivity extends AppCompatActivity {
         setupBackButton();
         setupDarkModeSwitch();
         setupNotificationSwitch();
-        setupEditProfileButton();
     }
 
     private void setupBackButton() {
@@ -53,12 +52,6 @@ public class ProfileActivity extends AppCompatActivity {
         
         binding.switchNotification.setOnCheckedChangeListener((buttonView, isChecked) -> {
             prefs.edit().putBoolean(AppConstants.KEY_NOTIFICATIONS, isChecked).apply();
-        });
-    }
-
-    private void setupEditProfileButton() {
-        binding.btnEditProfile.setOnClickListener(v -> {
-            // TODO: Implement edit profile functionality
         });
     }
 

@@ -66,5 +66,4 @@
     <!-- Profile Screen -->
     <string name="dark_mode">Dark mode</string>
     <string name="notification">Notification</string>
-    <string name="edit_profile">Edit Profile</string>
 </resources>

@@ -166,13 +166,4 @@ public class CoffeeRepository {
                 .sum();
     }
 
-    public int getCartItemCount() {
-        List<CartItem> currentCart = cartItems.getValue();
-        if (currentCart == null) {
-            return 0;
-        }
-        return currentCart.stream()
-                .mapToInt(CartItem::getQuantity)
-                .sum();
-    }
 }

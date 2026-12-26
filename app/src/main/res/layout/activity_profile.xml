@@ -45,18 +45,6 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="@+id/beans" />
 
-    <Button
-        android:id="@+id/btnEditProfile"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
-        android:backgroundTint="@color/profile_edit_btn"
-        android:text="@string/edit_profile"
-        android:textColor="@color/black"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/beans" />
-
     <!-- Settings Section -->
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/cardDarkMode"
@@ -70,7 +58,7 @@
         app:cardElevation="2dp"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/btnEditProfile">
+        app:layout_constraintTop_toBottomOf="@+id/beans">
 
         <LinearLayout
             android:layout_width="match_parent"

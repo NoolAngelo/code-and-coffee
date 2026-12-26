@@ -79,10 +79,6 @@ public class CheckoutViewModel extends ViewModel {
         calculateTotalPrice();
     }
 
-    public boolean isToppingSelected(String topping) {
-        return selectedToppings.contains(topping);
-    }
-
     public void toggleFavorite() {
         Boolean current = isFavorite.getValue();
         isFavorite.setValue(current == null || !current);
